@@ -15,22 +15,23 @@ This repository does not store the lists themselves. It documents the feed and l
 ## Live numbers
 
 <!-- NRD-STATS:START -->
-**333,688** new domains seen so far today, December 27, 2026 (UTC).
+**179,882** new domains seen so far today, December 28, 2026 (UTC).
 
 | Window | Covers (UTC) | Domains | Download |
 | :-- | :-- | --: | :-- |
-| **Today** | 2026-12-27, still collecting | 333,688 | [TXT](https://smet.cz/nrd/data/today.txt) · [JSON](https://smet.cz/nrd/data/today.json) · [GZIP](https://smet.cz/nrd/data/today.txt.gz) |
-| **Last 7 days** | 2026-12-21 to 2026-12-27 | 3,170,513 | [TXT](https://smet.cz/nrd/data/7d.txt) · [JSON](https://smet.cz/nrd/data/7d.json) · [GZIP](https://smet.cz/nrd/data/7d.txt.gz) |
-| **Last 30 days** | 2026-11-28 to 2026-12-27 | 13,909,845 | [TXT](https://smet.cz/nrd/data/30d.txt) · [JSON](https://smet.cz/nrd/data/30d.json) · [GZIP](https://smet.cz/nrd/data/30d.txt.gz) |
-| **Last 90 days** | 2026-09-28 to 2026-12-26 | 36,481,704 | one file per day, see below |
+| **Today** | 2026-12-28, still collecting | 179,882 | [TXT](https://smet.cz/nrd/data/today.txt) · [JSON](https://smet.cz/nrd/data/today.json) · [GZIP](https://smet.cz/nrd/data/today.txt.gz) |
+| **Last 7 days** | 2026-12-22 to 2026-12-28 | 3,007,179 | [TXT](https://smet.cz/nrd/data/7d.txt) · [JSON](https://smet.cz/nrd/data/7d.json) · [GZIP](https://smet.cz/nrd/data/7d.txt.gz) |
+| **Last 30 days** | 2026-11-29 to 2026-12-28 | 13,762,352 | [TXT](https://smet.cz/nrd/data/30d.txt) · [JSON](https://smet.cz/nrd/data/30d.json) · [GZIP](https://smet.cz/nrd/data/30d.txt.gz) |
+| **Last 90 days** | 2026-09-29 to 2026-12-27 | 36,573,023 | one file per day, see below |
 
-Daily average over the last 90 closed days: **405,352** domains.
+Daily average over the last 90 closed days: **406,367** domains.
 
 ### Recent days
 
 | Date (UTC) | Day | Domains | Download |
 | :-- | :-- | --: | :-- |
-| 2026-12-27 (open) | Sunday | 333,688 | [TXT](https://smet.cz/nrd/data/daily/2026-12-27.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-27.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-27.txt.gz) |
+| 2026-12-28 (open) | Monday | 179,882 | [TXT](https://smet.cz/nrd/data/daily/2026-12-28.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-28.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-28.txt.gz) |
+| 2026-12-27 | Sunday | 333,688 | [TXT](https://smet.cz/nrd/data/daily/2026-12-27.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-27.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-27.txt.gz) |
 | 2026-12-26 | Saturday | 400,293 | [TXT](https://smet.cz/nrd/data/daily/2026-12-26.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-26.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-26.txt.gz) |
 | 2026-12-25 | Friday | 542,955 | [TXT](https://smet.cz/nrd/data/daily/2026-12-25.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-25.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-25.txt.gz) |
 | 2026-12-24 | Thursday | 439,936 | [TXT](https://smet.cz/nrd/data/daily/2026-12-24.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-24.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-24.txt.gz) |
@@ -43,9 +44,8 @@ Daily average over the last 90 closed days: **405,352** domains.
 | 2026-12-17 | Thursday | 472,062 | [TXT](https://smet.cz/nrd/data/daily/2026-12-17.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-17.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-17.txt.gz) |
 | 2026-12-16 | Wednesday | 780,133 | [TXT](https://smet.cz/nrd/data/daily/2026-12-16.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-16.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-16.txt.gz) |
 | 2026-12-15 | Tuesday | 524,514 | [TXT](https://smet.cz/nrd/data/daily/2026-12-15.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-15.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-15.txt.gz) |
-| 2026-12-14 | Monday | 411,450 | [TXT](https://smet.cz/nrd/data/daily/2026-12-14.txt) · [JSON](https://smet.cz/nrd/data/daily/2026-12-14.json) · [GZIP](https://smet.cz/nrd/data/daily/2026-12-14.txt.gz) |
 
-<sub>Numbers refreshed automatically from [manifest.json](https://smet.cz/nrd/data/manifest.json), last written December 27, 2026 at 20:10 UTC. 91 days are available in total.</sub>
+<sub>Numbers refreshed automatically from [manifest.json](https://smet.cz/nrd/data/manifest.json), last written December 28, 2026 at 03:50 UTC. 91 days are available in total.</sub>
 <!-- NRD-STATS:END -->
 
 ## Quick start
